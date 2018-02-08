@@ -1,0 +1,9 @@
+Welcome to the GWD_DEMO wiki!
+
+## Etudes pour passer REFERENTIEL BDD > REFERENTIEL FICHIER
+
+Plan 
+* L'export 
+* L'intégration 
+* Les modifications
+* Quel impact pour le passage en V8
